@@ -166,8 +166,3 @@ Independent design guidance. The 169 px panel height comes from Cycling ’74. S
 - [Cycling ’74 · live.colors](https://docs.cycling74.com/reference/live.colors/)
 - [Cycling ’74 · live.text](https://docs.cycling74.com/reference/live.text/) · [live.dial](https://docs.cycling74.com/reference/live.dial/)
 - [Ableton · Max for Live Production Guidelines](https://github.com/Ableton/maxdevtools/blob/main/m4l-production-guidelines/m4l-production-guidelines.md)
-
-## Contributors
-
-- **Codex** — Writing, translation and technical review.
-- **Anonymous contributor** — Design direction and editorial feedback.
